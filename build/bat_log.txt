@@ -1,0 +1,3 @@
+[2/2] Compiling SIU Chess Arena...
+
+Build OK: build\SIU_Chess_Arena.exe
